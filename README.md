@@ -39,6 +39,7 @@ Issue Description (plain text)
 ### Install
 
 ```bash
+tar -xzf swe_bench_baseline.tar.gz
 cd swe_bench_baseline
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
