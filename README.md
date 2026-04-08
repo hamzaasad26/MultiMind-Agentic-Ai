@@ -3,5 +3,6 @@
 You give the system a buggy Python file + error description. Four specialized agents coordinate to diagnose, fix, test, and review the code autonomously.
 
 ## Architecture
-docs/multimind_architecture.svg
+![Alt text](docs/multimind_architecture.svg)
+
 
