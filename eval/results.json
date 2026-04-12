@@ -1,0 +1,364 @@
+{
+  "summary": {
+    "total_cases": 15,
+    "passed": 15,
+    "failed": 0,
+    "success_rate_pct": 100.0,
+    "tests_passed_count": 15,
+    "avg_iterations": 1.13,
+    "max_iterations": 3,
+    "avg_review_score": 9.2,
+    "avg_elapsed_sec": 10.17,
+    "total_elapsed_sec": 152.54,
+    "avg_tokens_per_task": 452,
+    "total_tokens_estimated": 6777,
+    "error_propagation_incidents": 0,
+    "category_breakdown": {
+      "off_by_one": {
+        "pass_rate": 100.0,
+        "passed": 2,
+        "total": 2
+      },
+      "type_error": {
+        "pass_rate": 100.0,
+        "passed": 2,
+        "total": 2
+      },
+      "logic_error": {
+        "pass_rate": 100.0,
+        "passed": 5,
+        "total": 5
+      },
+      "runtime_error": {
+        "pass_rate": 100.0,
+        "passed": 6,
+        "total": 6
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "TC01",
+      "category": "off_by_one",
+      "file": "find_max.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "off_by_one",
+      "elapsed_sec": 3.78,
+      "input_tokens": 73,
+      "output_tokens": 376,
+      "total_tokens": 449,
+      "messages": [
+        "[Planner | iter=0] Located bug: find_max, lines 2-5 | Type: off_by_one",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC02",
+      "category": "type_error",
+      "file": "average.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "type_error",
+      "elapsed_sec": 3.3,
+      "input_tokens": 65,
+      "output_tokens": 446,
+      "total_tokens": 511,
+      "messages": [
+        "[Planner | iter=0] Located bug: calculate_average function, lines 2-5 | Type: type_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC03",
+      "category": "logic_error",
+      "file": "palindrome.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 3.16,
+      "input_tokens": 103,
+      "output_tokens": 399,
+      "total_tokens": 502,
+      "messages": [
+        "[Planner | iter=0] Located bug: is_palindrome function, lines 3-5 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC04",
+      "category": "runtime_error",
+      "file": "safe_div.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "runtime_error",
+      "elapsed_sec": 3.14,
+      "input_tokens": 32,
+      "output_tokens": 421,
+      "total_tokens": 453,
+      "messages": [
+        "[Planner | iter=0] Located bug: safe_divide function, lines 2-3 | Type: runtime_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC05",
+      "category": "logic_error",
+      "file": "factorial.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 10,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 2.85,
+      "input_tokens": 57,
+      "output_tokens": 329,
+      "total_tokens": 386,
+      "messages": [
+        "[Planner | iter=0] Located bug: factorial function, lines 3-4 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 10/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC06",
+      "category": "runtime_error",
+      "file": "remove_evens.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 3.14,
+      "input_tokens": 80,
+      "output_tokens": 425,
+      "total_tokens": 505,
+      "messages": [
+        "[Planner | iter=0] Located bug: remove_evens function, lines 1-4 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC07",
+      "category": "logic_error",
+      "file": "mutable_default.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 3.24,
+      "input_tokens": 64,
+      "output_tokens": 391,
+      "total_tokens": 455,
+      "messages": [
+        "[Planner | iter=0] Located bug: append_to function, lines 1-3 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC08",
+      "category": "type_error",
+      "file": "formatter.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "type_error",
+      "elapsed_sec": 7.92,
+      "input_tokens": 63,
+      "output_tokens": 397,
+      "total_tokens": 460,
+      "messages": [
+        "[Planner | iter=0] Located bug: format_greeting (line 1-2) | Type: type_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC09",
+      "category": "runtime_error",
+      "file": "fib.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 12.59,
+      "input_tokens": 63,
+      "output_tokens": 338,
+      "total_tokens": 401,
+      "messages": [
+        "[Planner | iter=0] Located bug: fibonacci function, lines 2-4 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC10",
+      "category": "logic_error",
+      "file": "first_half.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 10,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 13.34,
+      "input_tokens": 63,
+      "output_tokens": 323,
+      "total_tokens": 386,
+      "messages": [
+        "[Planner | iter=0] Located bug: first_half function, lines 2-3 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 10/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC11",
+      "category": "runtime_error",
+      "file": "word_count.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "runtime_error",
+      "elapsed_sec": 13.49,
+      "input_tokens": 68,
+      "output_tokens": 399,
+      "total_tokens": 467,
+      "messages": [
+        "[Planner | iter=0] Located bug: word_count function, lines 2-4 | Type: runtime_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC12",
+      "category": "logic_error",
+      "file": "grade.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 14.47,
+      "input_tokens": 94,
+      "output_tokens": 406,
+      "total_tokens": 500,
+      "messages": [
+        "[Planner | iter=0] Located bug: get_grade function, lines 5-6 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC13",
+      "category": "runtime_error",
+      "file": "area.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 10,
+      "bug_type_found": "syntax_error",
+      "elapsed_sec": 12.39,
+      "input_tokens": 51,
+      "output_tokens": 286,
+      "total_tokens": 337,
+      "messages": [
+        "[Planner | iter=0] Located bug: rectangle_area (line 2-3) | Type: syntax_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 10/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC14",
+      "category": "off_by_one",
+      "file": "sum_n.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 1,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 13.42,
+      "input_tokens": 64,
+      "output_tokens": 386,
+      "total_tokens": 450,
+      "messages": [
+        "[Planner | iter=0] Located bug: sum_to_n function, lines 2-4 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=1] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    },
+    {
+      "id": "TC15",
+      "category": "runtime_error",
+      "file": "countdown.py",
+      "success": true,
+      "tests_passed": true,
+      "iterations": 3,
+      "review_score": 9,
+      "bug_type_found": "logic_error",
+      "elapsed_sec": 42.31,
+      "input_tokens": 132,
+      "output_tokens": 383,
+      "total_tokens": 515,
+      "messages": [
+        "[Planner | iter=0] Located bug: countdown function, lines 3-6 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] FAIL | Exit code: 1 | Regression risk: HIGH",
+        "[Reviewer | iter=1] Score: 2/10 | REJECTED",
+        "[Planner | iter=1] Located bug: countdown function, lines 4-6 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] FAIL | Exit code: 0 | Regression risk: MEDIUM",
+        "[Reviewer | iter=2] Score: 2/10 | REJECTED",
+        "[Planner | iter=2] Located bug: countdown function, lines 3-6 | Type: logic_error",
+        "[Coder] Fix applied. Syntax: OK",
+        "[Tester] PASS | Exit code: 0 | Regression risk: LOW",
+        "[Reviewer | iter=3] Score: 9/10 | APPROVED"
+      ],
+      "error": null
+    }
+  ]
+}
